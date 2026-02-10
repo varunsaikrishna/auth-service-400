@@ -1,1 +1,1 @@
-refactor: simplify state management\nfix: resolve null pointer exception in parser\nfeat: add authentication middleware\n
+refactor: simplify state management\nfix: resolve null pointer exception in parser\nfeat: add authentication middleware\ntest: add unit tests for api endpoints\n

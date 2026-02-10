@@ -1,1 +1,1 @@
-refactor: simplify state management\nfix: resolve null pointer exception in parser\n
+refactor: simplify state management\nfix: resolve null pointer exception in parser\nfeat: add authentication middleware\n
